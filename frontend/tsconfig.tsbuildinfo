@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/axios.ts","./src/components/Dashboard.tsx","./src/components/Login.tsx","./src/components/ProtectedRoute.tsx","./src/components/Register.tsx","./src/context/AuthContext.tsx"],"version":"5.9.3"}
