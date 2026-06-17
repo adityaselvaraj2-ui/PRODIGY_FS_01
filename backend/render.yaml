@@ -1,0 +1,20 @@
+# Render Blueprint for the PRODIGY_FS_01 backend.
+# Either use this file (New + -> Blueprint) or configure the service manually
+# using the values in README.md -> Deployment.
+services:
+  - type: web
+    name: prodigy-fs-01-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: FRONTEND_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
